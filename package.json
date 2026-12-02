@@ -1,0 +1,12 @@
+{
+  "name": "google-sheet-to-code",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Direct Google Sheets to GitHub source publishing with Apps Script",
+  "scripts": {
+    "test": "node --test test.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
