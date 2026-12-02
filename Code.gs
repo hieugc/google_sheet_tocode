@@ -60,7 +60,7 @@ function config_(){
   if(!/^[A-Za-z0-9-]+$/.test(x.OWNER||'')||!/^[A-Za-z0-9_.-]+$/.test(x.REPO||'')||['.','..'].includes(x.REPO))throw Error('Enter valid OWNER and REPO');
   if(!/^[A-Za-z0-9][A-Za-z0-9._/-]*$/.test(x.BRANCH||'')||x.BRANCH.includes('..')||x.BRANCH.includes('//')||x.BRANCH.endsWith('/')||x.BRANCH.split('/').some(p=>p.startsWith('.')||p.endsWith('.lock')))throw Error('Invalid BRANCH');
   if(!x.COMMIT_MESSAGE||x.COMMIT_MESSAGE.length>500)throw Error('Commit message must be 1-500 characters');
-  return {owner:x.OWNER|repo:x.REPO,branch:x.BRANCH,message:x.COMMIT_MESSAGE};
+  return {owner:x.OWNER,repo:x.REPO,branch:x.BRANCH,message:x.COMMIT_MESSAGE};
 }
 function api_(c){
   const token=props_().getProperty('GITHUB_TOKEN');if(!token)throw Error('Set personal token first');
