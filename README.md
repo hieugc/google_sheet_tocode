@@ -4,7 +4,7 @@ A bound Google Apps Script that publishes selected UTF-8 text files from one Goo
 
 ## Target deployment
 
-- Google Sheet: `Github codes` (the spreadsheet ID is configured in the deployment instructions, not hard-coded in source).
+- Google Sheet: [`Github codes`](https://docs.google.com/spreadsheets/d/1szHvqM-qYXgOhqLvZxuRBFPHvh-unm3mPJ-BCq--xJM/edit).
 - GitHub repository: [`hieugc/google_sheet_tocode`](https://github.com/hieugc/google_sheet_tocode)
 - Default branch: `main`
 
